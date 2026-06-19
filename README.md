@@ -1,4 +1,4 @@
-# solicita-o-de-pintura-
+# Sistema de solicitação de pinturas desenvolvido em Python, com cadastro, validação de dados e histórico de solicitações. 🐍📋
 📋 Sistema de Solicitação de Pinturas | Python
 
 🚀 Mais um projeto concluído!
